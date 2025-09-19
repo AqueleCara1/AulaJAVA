@@ -1,0 +1,13 @@
+package Exercitando1109;
+
+public class Pedido {
+    String numero;
+    Cliente cliente;
+    ItemPedido itempedido;
+
+     Pedido(String numero,Cliente cliente,ItemPedido itempedido){
+        this.numero = numero;
+        this.cliente = cliente;
+        this.itempedido = itempedido;
+    }
+}
